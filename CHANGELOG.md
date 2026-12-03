@@ -12,6 +12,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 ### Added
 
+## [6.13.0] - 2026-12-03
+
+### Changed
+
+- Change default compiler to ifx 2025.3 (with Intel MPI 2021.17)
+
 ## [6.12.0] - 2026-11-25
 
 ### Changed
