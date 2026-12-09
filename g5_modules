@@ -89,7 +89,7 @@ else if (($node =~ pfe*) || ($node =~ afe*) || ($node =~ athfe*) || \
       set TOSS_VERSION = "TOSS5"
    endif
 
-else if ( -d /ford1/share/gmao_SIteam/ && -d /ford1/local/ && $arch == Linux ) then
+else if ( -d /ford1/share/gmao_SIteam/ && -d /ford1/local/ && $arch == Linux && $node !~ *bucy* ) then
    set site = "GMAO.desktop"
 
 else
@@ -195,8 +195,10 @@ else if ( $site == NAS ) then
       set mod6 = mpi/mpich-ifx
 
       set mod7 = other/ISSM/geos/1.0.6/ifx_2025.3-craympich_8.1.33
+      # Needed for performance on Athena. Might need removing if NAS fixes this internally
+      set mod8 = hpe-libfabric/2.3.1
 
-      set mods = ( $mod1 $mod2 $mod3 $mod4 $mod5 $mod6 $mod7 )
+      set mods = ( $mod1 $mod2 $mod3 $mod4 $mod5 $mod6 $mod7 $mod8 )
       set modinit = /opt/cray/pe/modules/3.2.11.7/init/csh
 
       set switchmods = ( intel/latest:intel/2025.3.0 )
