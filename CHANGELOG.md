@@ -12,6 +12,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 ### Added
 
+## [6.15.0] - 2026-12-09
+
+### Changed
+
+- Load `hpe-libfabric/2.3.1` at NAS on TOSS5
+  - This restores performance that degraded at some point (OS update possibly?)
+  - This might need to be removed if NAS fixes this internally in their modulefiles
+- Exclude bucy from GMAO.desktop as bucy uses LMod to manage Baselibs, etc.
+
 ## [6.14.0] - 2026-12-08
 
 ### Changed
