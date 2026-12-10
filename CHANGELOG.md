@@ -12,6 +12,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 ### Added
 
+## [6.16.0] - 2026-12-10
+
+### Changed
+
+- Update ISSM module to geos/1.0.7
+
 ## [6.15.0] - 2026-12-09
 
 ### Changed
