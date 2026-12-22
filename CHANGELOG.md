@@ -10,6 +10,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 ### Fixed
 ### Removed
+
+- Remove support for NAS Broadwell nodes, which have been retired, including the `-bro` option of `build.csh`
+
 ### Added
 
 ## [5.31.0] - 2026-12-10

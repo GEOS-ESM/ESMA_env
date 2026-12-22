@@ -142,7 +142,6 @@ while ($#argv)
    if ("$1" == "-rom")  set nodeTYPE = "Rome"
    if ("$1" == "-cas")  set nodeTYPE = "CascadeLake"
    if ("$1" == "-sky")  set nodeTYPE = "Skylake"
-   if ("$1" == "-bro")  set nodeTYPE = "Broadwell"
 
    # reset Fortran TMPDIR
    #---------------------
@@ -337,7 +336,7 @@ endif
 if ( $SITE == NAS ) then
 
    set nT = `echo $nodeTYPE | cut -c1-3 | tr "[A-Z]" "[a-z]"`
-   if (($nT != bro) && ($nT != sky) && ($nT != cas) && ($nT != rom) && ($nT != mil) && ($nT != tur)) then
+   if (($nT != sky) && ($nT != cas) && ($nT != rom) && ($nT != mil) && ($nT != tur)) then
       echo "ERROR. Unknown node type at NAS: $nodeTYPE"
       exit 2
    endif
@@ -359,10 +358,8 @@ if ( $SITE == NAS ) then
    if ($nT == rom) set nT = 'rom_ait'
    if ($nT == cas) set nT = 'cas_ait'
    if ($nT == sky) set nT = 'sky_ele'
-   if ($nT == bro) set nT = 'bro_ele'
    set proc = ":model=$nT"
 
-   if ($nT == bro_ele) @ NCPUS_DFLT = 28
    if ($nT == sky_ele) @ NCPUS_DFLT = 40
    if ($nT == cas_ait) @ NCPUS_DFLT = 40
    if ($nT == rom_ait) @ NCPUS_DFLT = 128
@@ -947,7 +944,6 @@ flagged options
    -rom                 compile on Rome nodes (only at NAS)
    -cas                 compile on Cascade Lake nodes (only at NAS)
    -sky                 compile on Skylake nodes (only at NAS)
-   -bro                 compile on Broadwell nodes (only at NAS)
 
    Default NAS node type is based on login node:
       pfe*   -> Rome  (-rom)
